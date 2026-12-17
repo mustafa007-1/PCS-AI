@@ -1,0 +1,102 @@
+{
+  "settings": {
+    "workloads": 30,
+    "processes": 80,
+    "quantum": 10.0,
+    "alpha": 0.5,
+    "context_switch": 0.0
+  },
+  "prediction_error_ms": {
+    "LSTM": {
+      "MAE": 7.988663283776879,
+      "RMSE": 10.947612111754486,
+      "Bursts": 643
+    },
+    "Running mean": {
+      "MAE": 8.971229233009948,
+      "RMSE": 12.204099368454932,
+      "Bursts": 643
+    },
+    "Exponential average": {
+      "MAE": 9.143284306741243,
+      "RMSE": 12.289040963756536,
+      "Bursts": 643
+    }
+  },
+  "waiting_time_change": {
+    "backlog": {
+      "SJF (LSTM) vs SJF (exponential average)": {
+        "mean_pct": -3.461641901484488,
+        "low": -4.179291503175891,
+        "high": -2.7439922997930855,
+        "better_on": 30,
+        "workloads": 30
+      },
+      "SJF (LSTM) vs SJF (running mean)": {
+        "mean_pct": 2.963873644548992,
+        "low": 2.1646269386572485,
+        "high": 3.7631203504407353,
+        "better_on": 3,
+        "workloads": 30
+      },
+      "SJF (LSTM) vs Round Robin": {
+        "mean_pct": -30.703407838365173,
+        "low": -31.412339229408598,
+        "high": -29.99447644732175,
+        "better_on": 30,
+        "workloads": 30
+      },
+      "SJF (LSTM) vs FCFS": {
+        "mean_pct": -44.95422003423368,
+        "low": -45.73229331432071,
+        "high": -44.17614675414665,
+        "better_on": 30,
+        "workloads": 30
+      },
+      "SJF (LSTM) vs SJF (oracle)": {
+        "mean_pct": 10.069599324255686,
+        "low": 8.781299549595982,
+        "high": 11.35789909891539,
+        "better_on": 0,
+        "workloads": 30
+      }
+    },
+    "steady": {
+      "SJF (LSTM) vs SJF (exponential average)": {
+        "mean_pct": -8.02568693008205,
+        "low": -12.203987602155337,
+        "high": -3.8473862580087648,
+        "better_on": 25,
+        "workloads": 30
+      },
+      "SJF (LSTM) vs SJF (running mean)": {
+        "mean_pct": 4.975911297298341,
+        "low": 0.5268585965093715,
+        "high": 9.42496399808731,
+        "better_on": 9,
+        "workloads": 30
+      },
+      "SJF (LSTM) vs Round Robin": {
+        "mean_pct": -22.210741615851752,
+        "low": -25.13974005013725,
+        "high": -19.281743181566256,
+        "better_on": 29,
+        "workloads": 30
+      },
+      "SJF (LSTM) vs FCFS": {
+        "mean_pct": -34.36484078862826,
+        "low": -36.74951489902274,
+        "high": -31.980166678233775,
+        "better_on": 30,
+        "workloads": 30
+      },
+      "SJF (LSTM) vs SJF (oracle)": {
+        "mean_pct": 11.418599179163554,
+        "low": 6.309706249716756,
+        "high": 16.527492108610353,
+        "better_on": 6,
+        "workloads": 30
+      }
+    }
+  }
+}

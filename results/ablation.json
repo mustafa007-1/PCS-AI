@@ -1,0 +1,16 @@
+{
+  "backlog": {
+    "Exponential average": 0.0,
+    "LSTM": -3.5,
+    "Running mean": -6.2,
+    "True kind, take turns": 6.9,
+    "True kind, same process first": -22.4
+  },
+  "steady": {
+    "Exponential average": 0.0,
+    "LSTM": -8.0,
+    "Running mean": -12.2,
+    "True kind, take turns": -6.1,
+    "True kind, same process first": -29.7
+  }
+}

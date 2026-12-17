@@ -1,9 +1,8 @@
-torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
-numpy
-pandas
-matplotlib
-seaborn
-simpy
-streamlit
-scikit-learn
-tqdm
+# PyTorch without GPU support is a much smaller download:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.6
+numpy>=1.26
+pandas>=2.2
+simpy>=4.1
+streamlit>=1.50
+altair>=5.5
